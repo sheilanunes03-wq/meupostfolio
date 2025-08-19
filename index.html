@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Análise de Dados</title>
+    <!-- Inclui a biblioteca Tailwind CSS para um design moderno e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f4f8; /* Cor de fundo cinza claro */
+            color: #334155; /* Cor de texto cinza escuro para contraste */
+            scroll-behavior: smooth; /* Animação de rolagem suave */
+        }
+        .text-accent {
+            color: #4b5563; /* Cor de destaque cinza escuro para um visual profissional */
+        }
+        .btn-primary {
+            background-color: #4b5563;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(75, 85, 99, 0.4);
+        }
+        .portfolio-item img {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho e Navegação -->
+    <header class="bg-white/70 backdrop-blur-sm fixed w-full z-10 py-4 px-6 md:px-12 rounded-b-3xl shadow-md">
+        <nav class="container mx-auto flex items-center justify-between">
+            <a href="#home" class="text-2xl md:text-3xl font-bold text-gray-800 tracking-wide">
+                Sheila Nunes<span class="text-accent">.</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-lg font-semibold">
+                <a href="#about" class="hover:text-accent transition duration-300">Sobre</a>
+                <a href="#services" class="hover:text-accent transition duration-300">Serviços</a>
+                <a href="#portfolio" class="hover:text-accent transition duration-300">Portfólio</a>
+                <a href="#contact" class="hover:text-accent transition duration-300">Contato</a>
+            </div>
+            <!-- Menu hamburguer para mobile -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-800 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <!-- Menu mobile (oculto por padrão) -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 text-center text-lg font-semibold">
+            <a href="#about" class="block py-2 hover:text-accent transition duration-300">Sobre</a>
+            <a href="#services" class="block py-2 hover:text-accent transition duration-300">Serviços</a>
+            <a href="#portfolio" class="block py-2 hover:text-accent transition duration-300">Portfólio</a>
+            <a href="#contact" class="block py-2 hover:text-accent transition duration-300">Contato</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Inicial (Home) - Foco em conversão -->
+        <section id="home" class="h-screen flex items-center justify-center text-center p-8 bg-cover bg-center" style="background-image: url('https://placehold.co/1920x1080/64748b/ffffff?text=Background');">
+            <div class="bg-white/80 p-8 md:p-16 rounded-xl shadow-xl max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-800 leading-tight mb-4">
+                    Eu transformo dados em <span class="text-accent">estratégia e resultados</span>.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-8">
+                    Análise de indicadores, dashboards interativos e insights que impulsionam o crescimento do seu negócio.
+                </p>
+                <a href="#portfolio" class="inline-block px-8 py-4 text-lg font-bold text-white rounded-full btn-primary shadow-lg">
+                    Ver meus projetos de destaque
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção Sobre Mim -->
+        <section id="about" class="py-20 px-6 md:px-12">
+            <div class="container mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/3 flex justify-center">
+                    <img src="https://i.imgur.com/R1CXbh0.jpeg" alt="Uma foto profissional do analista" class="rounded-full w-64 h-64 md:w-80 md:h-80 object-cover shadow-2xl border-4 border-accent">
+                </div>
+                <div class="w-full md:w-2/3 text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Sobre Mim</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Como Analista de Indicadores, minha missão é extrair valor de grandes volumes de dados. Com 9 anos de experiência em análise de negócios, ajudo empresas a tomar decisões mais inteligentes, baseadas em evidências claras e mensuráveis.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Minhas habilidades incluem o uso avançado das ferramentas do Microsoft Office, como Word, Excel e Power BI, para o desenvolvimento e análise de indicadores KPI. Atividade complementar, atuo no desenvolvimento, teste e homologação de novos sistemas logísticos, em parceria com o programador contratado para este fim.
+                    </p>
+                    <a href="#contact" class="mt-8 inline-block px-6 py-3 text-white font-bold rounded-full btn-primary shadow-md">
+                        Vamos nos conectar
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Serviços -->
+        <section id="services" class="py-20 px-6 md:px-12 bg-gray-200">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">Meus Serviços</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Cartão de Serviço 1 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-300 transition duration-300 hover:border-accent hover:shadow-2xl">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent">Análise e Otimização de KPIs</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Definição, acompanhamento e otimização de indicadores chave de performance para atingir metas de negócio.
+                        </p>
+                    </div>
+                    <!-- Cartão de Serviço 2 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-300 transition duration-300 hover:border-accent hover:shadow-2xl">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent">Criação de Dashboards Interativos</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Desenvolvimento de dashboards em Power BI, para visualização de dados em tempo real.
+                        </p>
+                    </div>
+                    <!-- Cartão de Serviço 3 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-300 transition duration-300 hover:border-accent hover:shadow-2xl">
+                        <h3 class="text-2xl font-semibold mb-4 text-accent">Consultoria em Business Intelligence</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Orientação estratégica para implementação de cultura de dados e infraestrutura de BI na sua empresa.
+                        </p>
+                    </div>
+                </div>
+                <a href="#contact" class="mt-12 inline-block px-8 py-4 text-lg font-bold text-white rounded-full btn-primary shadow-lg">
+                    Converse sobre uma vaga
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção de Portfólio -->
+        <section id="portfolio" class="py-20 px-6 md:px-12">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">Meus Projetos</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Item do Portfólio 1 -->
+                    <div class="portfolio-item bg-gray-200 rounded-xl overflow-hidden shadow-lg border border-gray-300">
+                        <!-- Imagem do dashboard KPI.png -->
+                        <img src="https://i.imgur.com/xLda7Zx.png" alt="Dashboard de Nível de Serviço" class="w-full h-auto object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Análise de Performance de Entregas</h3>
+                            <p class="text-gray-600">
+                                Dashboard interativo que permite ao cliente aumentar a eficiência de vendas . Com os indicadores certos, sua empresa pode não só melhorar a qualidade do suporte prestado, mas também aumentar a satisfação e fidelização.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Item do Portfólio 2 -->
+                    <div class="portfolio-item bg-gray-200 rounded-xl overflow-hidden shadow-lg border border-gray-300">
+                        <!-- Nova imagem para o segundo projeto -->
+                        <img src="https://i.imgur.com/yhrkHfG.png" alt="Análise de Custos Operacionais" class="w-full h-auto object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Otimização de Custos Operacionais</h3>
+                            <p class="text-gray-600">
+                                Estudo de dados que identifica oportunidades de redução nos custos .
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Item do Portfólio 3 -->
+                    <div class="portfolio-item bg-gray-200 rounded-xl overflow-hidden shadow-lg border border-gray-300">
+                        <img src="https://i.imgur.com/Wy4Imf5.png" alt="Análise de Churn de Clientes" class="w-full h-auto object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Previsão de Churn de Clientes</h3>
+                            <p class="text-gray-600">
+                                Modelo de previsão de churn que ajuda a equipe de retenção a reduzir a perda de clientes .
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contact" class="py-20 px-6 md:px-12 bg-gray-200">
+            <div class="container mx-auto max-w-2xl text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Vamos nos conectar?</h2>
+                <p class="text-gray-600 mb-8 leading-relaxed">
+                    Se você é um recrutador, gerente de contratação ou líder de projeto, adoraria conversar sobre como minha experiência pode agregar valor à sua equipe.
+                </p>
+                <!-- Formulário de contato que envia para o e-mail -->
+                <form id="contact-form" action="https://formspree.io/f/f-sheilanunes.03@gmail.com" method="POST" class="space-y-6">
+                    <div>
+                        <input type="text" id="name" name="name" placeholder="Seu Nome" class="w-full p-4 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-accent" required>
+                    </div>
+                    <div>
+                        <input type="email" id="email" name="_replyto" placeholder="Seu E-mail Corporativo" class="w-full p-4 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-accent" required>
+                    </div>
+                    <div>
+                        <textarea id="message" name="message" rows="5" placeholder="Fale sobre a oportunidade" class="w-full p-4 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-accent" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-8 py-4 text-lg font-bold text-white rounded-full btn-primary shadow-lg">
+                        Enviar por E-mail
+                    </button>
+                </form>
+
+                <p class="text-gray-600 mt-8 mb-4">
+                    Ou, se preferir, me envie uma mensagem direta no WhatsApp:
+                </p>
+                <!-- Botão para WhatsApp -->
+                <a href="https://wa.me/5511980496259" target="_blank" class="inline-block w-full md:w-auto px-8 py-4 text-lg font-bold rounded-full whatsapp-btn shadow-lg">
+                    <svg class="w-6 h-6 inline-block mr-2 -mt-1" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.04 2.843c-5.462 0-9.917 4.455-9.917 9.916 0 1.579.413 3.125 1.192 4.545l-1.258 4.582 4.717-1.233c1.372.775 2.923 1.189 4.502 1.189 5.46 0 9.914-4.454 9.914-9.915 0-5.46-4.454-9.915-9.914-9.915zm0 18.06c-1.46 0-2.91-.4-4.275-1.165l-3.085.808.825-3.003c-.878-1.52-1.34-3.239-1.34-4.99 0-4.52 3.67-8.192 8.19-8.192s8.19 3.672 8.19 8.192c0 4.52-3.67 8.19-8.19 8.19zm2.404-5.32c-.134-.23-1.077-.534-1.24-.6s-.284-.23-.404-.23c-.12 0-.306-.058-.45.23-.146.287-.56.69-.69.83-.12.146-.24.166-.45.056-.22-.11-1.02-.38-1.944-1.2-2.73-2.677-1.488-2.618-.49-4.22.1-.16.23-.23.32-.23.08-.02.5-.16.62-.31.12-.146.16-.23.23-.42.07-.19.04-.37.02-.45-.04-.08-1.52-3.64-1.65-3.95-.12-.3-.24-.26-.33-.26h-.37c-.12 0-.31.045-.47.23-.16.19-.62.6-1.115 1.17-.495.575-.95 1.3-1.09 1.48-.146.18-.3.38-.146.68.15.3.73.96.845 1.12.115.15 1.43 2.18 1.63 2.33.2.146.33.22.56.29.23.07.72.62.91.75.18.12.43.2.62.16.19-.04.64-.26.84-.52.2-.26.23-.47.36-.69z"/>
+                    </svg>
+                    Mensagem via WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-300 text-center py-6">
+        <p class="text-gray-600 text-sm">&copy; 2024 Sheila Nunes. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Funcionalidade para o menu mobile
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Funcionalidade de rolagem suave para os links de navegação
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Fecha o menu mobile após a seleção
+        if (!mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+        }
+            });
+        });
+
+        // Simula o envio de formulário para demonstração
+        // O código de envio de formulário para e-mail foi removido
+        // e substituído por uma solução Formspree no HTML.
+    </script>
+</body>
+</html>
